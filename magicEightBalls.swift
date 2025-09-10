@@ -1,4 +1,4 @@
-let playerName = "Idil"
+let playerName = "Mochi"
 let playerQuestion = "Will I find my love?"
 
 let randomNumber = Int.random(in: 1...9)
@@ -29,5 +29,6 @@ switch randomNumber {
 
 print("\(playerName) asks: \(playerQuestion)")
 print("Magic 8 Ball's answer: \(eightBall)")  
+
 
 
